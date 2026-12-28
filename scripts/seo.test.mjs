@@ -48,7 +48,7 @@ test('initial HTML contains the existing public explanations and complete DAO na
   '/code-of-conduct':'Do not share the personal information of community members without their consent.',
   '/structure':'Each subDAO holds one-third of voting power; major matters need a two-thirds consensus.',
   '/contribute':'Tell us what you would like to contribute. Submit with your wallet on Base, then follow review, your memorandum and credential from My contribution.',
-  '/hq':'429W, 182S',
+  '/hq':'Bittrees HQ is moving to Canopy, our new metaverse at bittrees.world.',
   '/69420':'Bittrees Revenue and Token Flow',
   '/proposals':'Bittrees Improvement Proposals (BIPs), voted by BGOV common-stock holders.',
   '/forum':'Starting a discussion requires 69 BGOV; any connected wallet can reply.',
@@ -75,4 +75,10 @@ test('favicon, manifest and image assets identify Governance',()=>{
  const manifest=JSON.parse(readFileSync('public/site.webmanifest'));assert.equal(manifest.name,'Bittrees Governance');
  for(const icon of manifest.icons)assert(existsSync('public'+icon.src));
  const png=readFileSync('public/social/governance.png');assert.equal(png.readUInt32BE(16),1200);assert.equal(png.readUInt32BE(20),630);
+});
+
+test('HQ points to Bittrees World without obsolete parcel claims',()=>{
+ const html=readFileSync('dist/seo/hq.html','utf8');
+ assert(html.includes('href="https://bittrees.world"'));
+ assert(!/voxels\.com|429W|on-chain parcel|headquarters in Voxels/i.test(html));
 });

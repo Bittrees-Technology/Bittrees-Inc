@@ -28,11 +28,10 @@ export const GOV_LINKS = {
   wiki: "https://bittrees.eth.limo/binc/", // TODO(confirm): canonical wiki/handbook URL
 } as const;
 
-/** Bittrees, Inc. metaverse headquarters — a parcel in the Voxels world. */
+/** Bittrees headquarters in Canopy, the Bittrees World metaverse. */
 export const METAVERSE_HQ = {
-  world: "Voxels",
-  coords: "429W, 182S",
-  url: "https://www.voxels.com/play?coords=W@429W,182S",
+  world: "Canopy · Bittrees World",
+  url: "https://bittrees.world",
 } as const;
 
 /**
