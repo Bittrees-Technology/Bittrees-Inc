@@ -1,10 +1,10 @@
 import { METAVERSE_HQ } from "../lib/links";
 
-/** What the HQ is for — kept honest and concrete. */
+/** The purpose of the HQ, rather than a list of guaranteed live features. */
 const USES = [
-  { title: "Governance gatherings", body: "Town halls and proposal discussions in a shared space, alongside the on-chain vote." },
-  { title: "Showcase", body: "A persistent home for Bittrees technology, partners, and the things the subDAOs ship." },
-  { title: "Community", body: "An open door for members, contributors, and the wider metaverse community to meet." },
+  { title: "Governance gatherings", body: "A place for the community to connect around ideas and governance discussions. Formal voting remains in Gov." },
+  { title: "Showcase", body: "A home for exploring Bittrees projects and the ideas behind them." },
+  { title: "Community", body: "A shared destination for members, contributors, and people discovering Bittrees." },
 ];
 
 export default function Metaverse() {
@@ -23,9 +23,8 @@ export default function Metaverse() {
             marginTop: "0.5rem",
           }}
         >
-          Bittrees, Inc. is a metaverse company deploying and growing technology in the digital
-          space. Our headquarters is an on-chain parcel in {METAVERSE_HQ.world} — a browser-based
-          world you can walk into directly.
+          Bittrees HQ is moving to Canopy, our new metaverse at bittrees.world.
+          Visit Bittrees World in your browser and explore the home of our digital community.
         </p>
       </header>
 
@@ -49,8 +48,7 @@ export default function Metaverse() {
               Bittrees HQ
             </p>
             <p style={{ fontFamily: "var(--font-sans)", fontSize: "0.85rem", color: "var(--color-ink-muted)", margin: "0.25rem 0 0" }}>
-              {METAVERSE_HQ.world} · parcel{" "}
-              <span style={{ fontFamily: "var(--font-mono)", color: "var(--color-ink)" }}>{METAVERSE_HQ.coords}</span>
+              {METAVERSE_HQ.world}
             </p>
           </div>
         </div>
@@ -66,13 +64,12 @@ export default function Metaverse() {
       </div>
 
       <p style={{ fontFamily: "var(--font-sans)", fontSize: "0.78rem", color: "var(--color-ink-dim)", margin: "-0.75rem 0 0" }}>
-        Opens in a new tab on voxels.com. Runs in the browser — no download required; connect a
-        wallet there if you want to interact on-chain.
+        Opens bittrees.world in a new tab. Enable JavaScript to visit Canopy.
       </p>
 
-      {/* What happens here */}
+      {/* What the HQ is for */}
       <section style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
-        <p className="text-label">What happens here</p>
+        <p className="text-label">What the HQ is for</p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "1rem" }}>
           {USES.map((u) => (
             <div key={u.title} className="card" style={{ display: "flex", flexDirection: "column", gap: "0.4rem" }}>
