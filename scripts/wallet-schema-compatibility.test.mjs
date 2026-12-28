@@ -44,3 +44,13 @@ test('typed-data schema preserves signing structure and rejects malformed defini
   assert.deepEqual(TypedData.parse(types), types);
   assert.equal(TypedData.safeParse({ Message: [{ name: 'contents', type: null }] }).success, false);
 });
+
+test('RainbowKit CSS selector dependency retains the CommonJS parse contract', () => {
+  const fromVanilla = createRequire(require.resolve('@vanilla-extract/css'));
+  const {parse} = fromVanilla('css-what');
+  const tokens = parse('.wallet:hover > button[data-state="open"]');
+  assert(tokens[0].some(t => t.type === 'attribute' && t.name === 'class' && t.value === 'wallet'));
+  assert(tokens[0].some(t => t.type === 'child'));
+  assert(tokens[0].some(t => t.type === 'attribute' && t.name === 'data-state' && t.value === 'open'));
+  assert.throws(() => parse('[data-state="unterminated]'));
+});
