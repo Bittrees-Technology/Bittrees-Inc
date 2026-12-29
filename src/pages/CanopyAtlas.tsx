@@ -12,7 +12,7 @@ export default function CanopyAtlas() {
   const [ring, setRing] = useState("places");
   const [selected, select] = useState<Place | null>(data.city.find(p=>p.id==='hq')!);
   const [view, setView] = useState({x:0,z:0,zoom:1});
-  const drag = useRef<{x:number;y:number;cx:number;cz:number;moved:boolean;place?:string}|null>(null);
+  const drag = useRef<{x:number;y:number;cx:number;cz:number;moved:boolean}|null>(null);
   const results = useRef<HTMLDivElement>(null);
   const resetList = () => results.current?.scrollTo(0,0);
   const svg = useRef<SVGSVGElement>(null);
@@ -29,9 +29,9 @@ export default function CanopyAtlas() {
       <div className="hq-atlas-chart">
         <svg ref={svg} viewBox={`${view.x-span/2} ${view.z-span/2} ${span} ${span}`} role="group" aria-labelledby={`${id}-title ${id}-help`} tabIndex={0}
           onKeyDown={e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const step=span/8;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','=','-','Home'].includes(e.key))e.preventDefault();if(e.key==='+'||e.key==='=')zoom(1.5);if(e.key==='-')zoom(1/1.5);if(e.key==='Home')setView({x:layer==='trams'?200:0,z:0,zoom:1});if(e.key.startsWith('Arrow'))setView(v=>({...v,x:v.x+(e.key==='ArrowRight'?step:e.key==='ArrowLeft'?-step:0),z:v.z+(e.key==='ArrowDown'?step:e.key==='ArrowUp'?-step:0)}));}}
-          onPointerDown={e=>{if(e.button!==0)return;drag.current={x:e.clientX,y:e.clientY,cx:view.x,cz:view.z,moved:false,place:(e.target as Element).closest("[data-place]")?.getAttribute("data-place")??undefined};e.currentTarget.setPointerCapture(e.pointerId);}}
+          onPointerDown={e=>{if(e.button!==0)return;drag.current={x:e.clientX,y:e.clientY,cx:view.x,cz:view.z,moved:false};e.currentTarget.setPointerCapture(e.pointerId);}}
           onPointerMove={e=>{const d=drag.current;if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.abs(dx)+Math.abs(dy)>5)d.moved=true;const matrix=svg.current?.getScreenCTM();if(matrix)setView(v=>({...v,x:d.cx-dx/matrix.a,z:d.cz-dy/matrix.d}));}}
-          onPointerUp={e=>{const d=drag.current;if(d&&!d.moved&&d.place){const p=visible.find(p=>p.id===d.place);if(p)choose(p);}drag.current=null;if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
+          onPointerUp={e=>{const d=drag.current;if(d&&!d.moved){const matrix=e.currentTarget.getScreenCTM();if(matrix){const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());const nearest=visible.map(p=>({p,distance:Math.hypot(p.x-point.x,p.z-point.y)})).sort((a,b)=>a.distance-b.distance)[0];if(nearest&&nearest.distance<=span/30)choose(nearest.p);}}drag.current=null;if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}
           onPointerCancel={()=>{drag.current=null;}}>
           <title id={`${id}-title`}>Interactive Canopy {layer} map</title><desc id={`${id}-help`}>Drag to pan. Use the zoom buttons or plus and minus keys. Arrow keys move the map; Home resets it. Select a destination from the map or the searchable list.</desc>
           <image href={`/hq/${layer}.svg`} x={-bounds[layer]/2} y={-bounds[layer]/2} width={bounds[layer]} height={bounds[layer]}/>

@@ -52,7 +52,7 @@
 .hq-atlas-chart svg {display:block;width:100%;height:auto;aspect-ratio:1;touch-action:none;cursor:grab}
 .hq-atlas-chart svg:active {cursor:grabbing}.hq-atlas-marker {cursor:pointer}.hq-atlas-marker:hover circle:last-child{stroke:white}
 .hq-atlas-north {position:absolute;top:1rem;right:1rem;color:#f3dfae;pointer-events:none}
-.hq-atlas-zoom {display:flex;position:absolute;bottom:2.7rem;left:1rem;gap:.3rem}
+.hq-atlas-zoom {display:flex;padding:.5rem 1rem 0;gap:.3rem}
 .hq-atlas-help {margin:0;padding:.6rem 1rem;color:#f3dfae;font-size:.8rem}
 .hq-atlas-directory {padding:1.25rem;min-width:0;background:var(--color-bg)}
 .hq-atlas-directory label {display:block;font-size:.85rem;font-weight:600;margin-bottom:.5rem}
