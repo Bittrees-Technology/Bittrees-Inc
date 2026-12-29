@@ -48,7 +48,7 @@ test('initial HTML contains the existing public explanations and complete DAO na
   '/code-of-conduct':'Do not share the personal information of community members without their consent.',
   '/structure':'Each subDAO holds one-third of voting power; major matters need a two-thirds consensus.',
   '/contribute':'Tell us what you would like to contribute. Submit with your wallet on Base, then follow review, your memorandum and credential from My contribution.',
-  '/hq':'Bittrees HQ is moving to Canopy, our new metaverse at bittrees.world.',
+  '/hq':'Bittrees HQ is our home in Canopy',
   '/69420':'Bittrees Revenue and Token Flow',
   '/proposals':'Bittrees Improvement Proposals (BIPs), voted by BGOV common-stock holders.',
   '/forum':'Starting a discussion requires 69 BGOV; any connected wallet can reply.',
@@ -80,5 +80,20 @@ test('favicon, manifest and image assets identify Governance',()=>{
 test('HQ points to Bittrees World without obsolete parcel claims',()=>{
  const html=readFileSync('dist/seo/hq.html','utf8');
  assert(html.includes('href="https://bittrees.world"'));
+ assert(html.includes('Future vision'));
+ assert(html.includes('https://bittrees.world/go/hq'));
+ assert(html.includes('not a promise of autonomous governance'));
  assert(!/voxels\.com|429W|on-chain parcel|headquarters in Voxels/i.test(html));
+});
+
+test('HQ city guide retains destination links, real images and current-versus-future boundaries',()=>{
+ const html=readFileSync('dist/seo/hq.html','utf8');
+ for(const id of ['tree','south','hq','gallery','workshop','theatre','gardens','frontier']) assert(html.includes(`href="https://bittrees.world/go/${id}"`));
+ for(const name of ['canopy.jpg','canopy-city-map.jpg']) {
+  assert(html.includes(`/hq/${name}`));
+  const image=readFileSync(`public/hq/${name}`); assert.equal(image.readUInt16BE(0),0xffd8);
+ }
+ assert(html.includes('Future vision'));
+ assert(html.includes('simulated and has no real monetary value'));
+ assert(html.includes('existing human approvals and safeguards'));
 });

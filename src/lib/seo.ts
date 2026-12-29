@@ -12,7 +12,7 @@ export const publicPages: Record<string, { title: string; description: string }>
   "/contribute": { title: "Become a Contributor | Bittrees", description: "Explore how to contribute to Bittrees, review contributor roles and find the application process for community participation." },
   "/vision": { title: "Vision Statement | Bittrees", description: "Read the Bittrees vision statement and learn about the ideas guiding the organization and its community." },
   "/code-of-conduct": { title: "Code of Conduct | Bittrees", description: "Read the Bittrees community code of conduct, including expectations for respectful participation and collaboration." },
-  "/hq": { title: "Metaverse Headquarters | Bittrees", description: "Visit Bittrees HQ in Canopy, the new Bittrees World metaverse at bittrees.world." },
+  "/hq": { title: "Metaverse Headquarters | Bittrees", description: "Visit Bittrees HQ in Canopy. Explore the city guide, discover why HQ exists and learn about our vision for people and agent societies." },
   "/69420": { title: "Revenue & Token Flow | Bittrees", description: "Explore the Bittrees revenue and token-flow model and how its components relate to the wider organization." },
 };
 export const privatePages = ["/admin", "/proposals/new", "/messenger"];
