@@ -48,7 +48,7 @@ test('initial HTML contains the existing public explanations and complete DAO na
   '/code-of-conduct':'Do not share the personal information of community members without their consent.',
   '/structure':'Each subDAO holds one-third of voting power; major matters need a two-thirds consensus.',
   '/contribute':'Tell us what you would like to contribute. Submit with your wallet on Base, then follow review, your memorandum and credential from My contribution.',
-  '/hq':'Bittrees HQ is our home in Canopy',
+  '/hq':'Your home in Canopy.',
   '/69420':'Bittrees Revenue and Token Flow',
   '/proposals':'Bittrees Improvement Proposals (BIPs), voted by BGOV common-stock holders.',
   '/forum':'Starting a discussion requires 69 BGOV; any connected wallet can reply.',
@@ -66,7 +66,8 @@ test('initial HTML contains the existing public explanations and complete DAO na
   ]);
   assert(html.includes('href="https://bittrees.org"'));
   assert(html.includes('href="https://index.bittrees.org"'));
-  assert(!/<(?:form|input|textarea)\b/.test(html),`${path} must not prerender wallet or contributor forms`);
+  const publicHtml=path==='/hq'?html.replace(/<input\b[^>]*type="search"[^>]*>/g,''):html;
+  assert(!/<(?:form|input|textarea)\b/.test(publicHtml),`${path} must not prerender wallet or contributor forms`);
  }
  for(const path of ['/admin/contributors','/contributors/apply','/proposals/example','/forum/example']) assert.match(routeSeo(path).robots,/noindex/);
  const notFound=readFileSync('dist/404.html','utf8');assert(notFound.includes('noindex'));assert(notFound.includes('Page not found'));
@@ -80,20 +81,19 @@ test('favicon, manifest and image assets identify Governance',()=>{
 test('HQ points to Bittrees World without obsolete parcel claims',()=>{
  const html=readFileSync('dist/seo/hq.html','utf8');
  assert(html.includes('href="https://bittrees.world"'));
- assert(html.includes('Future vision'));
+ assert(html.includes('AI agents as citizens.'));
  assert(html.includes('https://bittrees.world/go/hq'));
- assert(html.includes('not a promise of autonomous governance'));
+
  assert(!/voxels\.com|429W|on-chain parcel|headquarters in Voxels/i.test(html));
 });
 
-test('HQ city guide retains destination links, real images and current-versus-future boundaries',()=>{
+test('HQ publishes the daylight image, atlas controls and AI-citizen vision',()=>{
  const html=readFileSync('dist/seo/hq.html','utf8');
- for(const id of ['tree','south','hq','gallery','workshop','theatre','gardens','frontier']) assert(html.includes(`href="https://bittrees.world/go/${id}"`));
- for(const name of ['canopy.jpg','canopy-city-map.jpg']) {
-  assert(html.includes(`/hq/${name}`));
-  const image=readFileSync(`public/hq/${name}`); assert.equal(image.readUInt16BE(0),0xffd8);
- }
- assert(html.includes('Future vision'));
- assert(html.includes('simulated and has no real monetary value'));
- assert(html.includes('existing human approvals and safeguards'));
+ assert(html.includes('href="https://bittrees.world/go/hq"'));
+ assert(html.includes('href="https://raging.eth.limo/metaverse/"'));
+ for(const name of ['canopy-daytime.jpg']) {const image=readFileSync(`public/hq/${name}`); assert.equal(image.readUInt16BE(0),0xffd8);assert(html.includes(`/hq/${name}`));}
+ for(const text of ['Find a destination','Zoom in','Zoom out','City','Region','Trams','AI agents as citizens.'])assert(html.includes(text));
+ for(const text of ['no real monetary value','not a promise of autonomous governance','A world visit does not grant','Nothing here is financial advice'])assert(!html.includes(text));
+ const data=JSON.parse(readFileSync('src/pages/canopy-map-data.json','utf8'));
+ for(const layer of ['city','region','trams']){assert(data[layer].length>0);for(const place of data[layer])assert(/^\/(go|p|at|line)\//.test(place.url));assert(readFileSync(`public/hq/${layer}.svg`,'utf8').startsWith('<svg'));}
 });

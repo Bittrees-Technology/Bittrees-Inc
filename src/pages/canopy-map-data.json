@@ -1,0 +1,962 @@
+{
+  "city": [
+    {
+      "id": "tree",
+      "name": "Great Tree",
+      "x": 0,
+      "z": 0,
+      "url": "/go/tree",
+      "description": "The central oak and its shaded ring walk.",
+      "ring": null
+    },
+    {
+      "id": "south",
+      "name": "South Gate",
+      "x": 0,
+      "z": 179,
+      "url": "/go/south",
+      "description": "Walk through the arch and follow the avenue north to the tree.",
+      "ring": null
+    },
+    {
+      "id": "hq",
+      "name": "Bittrees HQ",
+      "x": 120,
+      "z": 0,
+      "url": "/go/hq",
+      "description": "Climb the front steps or take the curved ramp on the right.",
+      "ring": null
+    },
+    {
+      "id": "gallery",
+      "name": "NFT Gallery",
+      "x": 80,
+      "z": 80,
+      "url": "/go/gallery",
+      "description": "Explore the waterfront exhibition hall.",
+      "ring": null
+    },
+    {
+      "id": "workshop",
+      "name": "Voxel Workshop",
+      "x": 124,
+      "z": 80,
+      "url": "/go/workshop",
+      "description": "A studio for building with blocks and media.",
+      "ring": null
+    },
+    {
+      "id": "theatre",
+      "name": "Amphitheatre",
+      "x": -120,
+      "z": 0,
+      "url": "/go/theatre",
+      "description": "A gathering space on the western bank.",
+      "ring": null
+    },
+    {
+      "id": "gardens",
+      "name": "Hanging Gardens",
+      "x": -84,
+      "z": -84,
+      "url": "/go/gardens",
+      "description": "Terraced walks above the canal.",
+      "ring": null
+    },
+    {
+      "id": "frontier",
+      "name": "Frontier Gate",
+      "x": 0,
+      "z": -160,
+      "url": "/go/frontier",
+      "description": "Take the north road to the Sky Observatory.",
+      "ring": null
+    },
+    {
+      "id": "A01",
+      "name": "Parcel A01",
+      "x": 17.31255,
+      "z": -104.57665,
+      "url": "/p/A01",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A02",
+      "name": "Parcel A02",
+      "x": 29.03968,
+      "z": -101.94458,
+      "url": "/p/A02",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A03",
+      "name": "Parcel A03",
+      "x": 40.39346,
+      "z": -98.00188,
+      "url": "/p/A03",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A04",
+      "name": "Parcel A04",
+      "x": 50.74134,
+      "z": -93.0662,
+      "url": "/p/A04",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A05",
+      "name": "Parcel A05",
+      "x": 60.49564,
+      "z": -87.04182,
+      "url": "/p/A05",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A06",
+      "name": "Parcel A06",
+      "x": 71.33933,
+      "z": -78.4009,
+      "url": "/p/A06",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A07",
+      "name": "Parcel A07",
+      "x": 82.37747,
+      "z": -66.70796,
+      "url": "/p/A07",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A08",
+      "name": "Parcel A08",
+      "x": 92.52974,
+      "z": -51.71312,
+      "url": "/p/A08",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A09",
+      "name": "Parcel A09",
+      "x": 93.41817,
+      "z": 50.09038,
+      "url": "/p/A09",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A10",
+      "name": "Parcel A10",
+      "x": 52.8397,
+      "z": 91.89106,
+      "url": "/p/A10",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A11",
+      "name": "Parcel A11",
+      "x": 36.42793,
+      "z": 99.54399,
+      "url": "/p/A11",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A12",
+      "name": "Parcel A12",
+      "x": 22.21957,
+      "z": 103.64502,
+      "url": "/p/A12",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A13",
+      "name": "Parcel A13",
+      "x": -17.31255,
+      "z": 104.57665,
+      "url": "/p/A13",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A14",
+      "name": "Parcel A14",
+      "x": -29.03968,
+      "z": 101.94458,
+      "url": "/p/A14",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A15",
+      "name": "Parcel A15",
+      "x": -40.39346,
+      "z": 98.00188,
+      "url": "/p/A15",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A16",
+      "name": "Parcel A16",
+      "x": -50.74134,
+      "z": 93.0662,
+      "url": "/p/A16",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A17",
+      "name": "Parcel A17",
+      "x": -60.7991,
+      "z": 86.83012,
+      "url": "/p/A17",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A18",
+      "name": "Parcel A18",
+      "x": -73.8995,
+      "z": 75.99252,
+      "url": "/p/A18",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A19",
+      "name": "Parcel A19",
+      "x": -85.31874,
+      "z": 62.9024,
+      "url": "/p/A19",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A20",
+      "name": "Parcel A20",
+      "x": -94.78035,
+      "z": 47.46246,
+      "url": "/p/A20",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "A21",
+      "name": "Parcel A21",
+      "x": -35.38353,
+      "z": -99.92,
+      "url": "/p/A21",
+      "description": "Explore this location in Canopy.",
+      "ring": "A"
+    },
+    {
+      "id": "B01",
+      "name": "Parcel B01",
+      "x": 19.45344,
+      "z": -121.4519,
+      "url": "/p/B01",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B02",
+      "name": "Parcel B02",
+      "x": 33.90339,
+      "z": -118.23519,
+      "url": "/p/B02",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B03",
+      "name": "Parcel B03",
+      "x": 46.27558,
+      "z": -113.96302,
+      "url": "/p/B03",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B04",
+      "name": "Parcel B04",
+      "x": 57.745,
+      "z": -108.60255,
+      "url": "/p/B04",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B05",
+      "name": "Parcel B05",
+      "x": 67.70913,
+      "z": -102.68629,
+      "url": "/p/B05",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B06",
+      "name": "Parcel B06",
+      "x": 77.07227,
+      "z": -95.85857,
+      "url": "/p/B06",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B07",
+      "name": "Parcel B07",
+      "x": 86.05859,
+      "z": -87.88014,
+      "url": "/p/B07",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B08",
+      "name": "Parcel B08",
+      "x": 94.63615,
+      "z": -78.56844,
+      "url": "/p/B08",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B09",
+      "name": "Parcel B09",
+      "x": 103.38969,
+      "z": -66.63011,
+      "url": "/p/B09",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B10",
+      "name": "Parcel B10",
+      "x": 112.01409,
+      "z": -50.81184,
+      "url": "/p/B10",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B11",
+      "name": "Parcel B11",
+      "x": 112.01409,
+      "z": 50.81184,
+      "url": "/p/B11",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B12",
+      "name": "Parcel B12",
+      "x": 58.8791,
+      "z": 107.99191,
+      "url": "/p/B12",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B13",
+      "name": "Parcel B13",
+      "x": 42.47168,
+      "z": 115.43464,
+      "url": "/p/B13",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B14",
+      "name": "Parcel B14",
+      "x": 21.99267,
+      "z": 121.01786,
+      "url": "/p/B14",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B15",
+      "name": "Parcel B15",
+      "x": -19.45344,
+      "z": 121.4519,
+      "url": "/p/B15",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B16",
+      "name": "Parcel B16",
+      "x": -33.90339,
+      "z": 118.23519,
+      "url": "/p/B16",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B17",
+      "name": "Parcel B17",
+      "x": -46.27558,
+      "z": 113.96302,
+      "url": "/p/B17",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B18",
+      "name": "Parcel B18",
+      "x": -57.745,
+      "z": 108.60255,
+      "url": "/p/B18",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B19",
+      "name": "Parcel B19",
+      "x": -67.70913,
+      "z": 102.68629,
+      "url": "/p/B19",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B20",
+      "name": "Parcel B20",
+      "x": -81.0188,
+      "z": 92.54703,
+      "url": "/p/B20",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B21",
+      "name": "Parcel B21",
+      "x": -89.66314,
+      "z": 84.19929,
+      "url": "/p/B21",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B22",
+      "name": "Parcel B22",
+      "x": -97.84324,
+      "z": 74.53657,
+      "url": "/p/B22",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B23",
+      "name": "Parcel B23",
+      "x": -106.08918,
+      "z": 62.24215,
+      "url": "/p/B23",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B24",
+      "name": "Parcel B24",
+      "x": -114.04361,
+      "z": 46.07661,
+      "url": "/p/B24",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B25",
+      "name": "Parcel B25",
+      "x": -114.51987,
+      "z": -44.87984,
+      "url": "/p/B25",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B26",
+      "name": "Parcel B26",
+      "x": -48.25747,
+      "z": -113.13804,
+      "url": "/p/B26",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "B27",
+      "name": "Parcel B27",
+      "x": -31.21223,
+      "z": -118.97393,
+      "url": "/p/B27",
+      "description": "Explore this location in Canopy.",
+      "ring": "B"
+    },
+    {
+      "id": "C01",
+      "name": "Parcel C01",
+      "x": 33.79593,
+      "z": -144.08968,
+      "url": "/p/C01",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C02",
+      "name": "Parcel C02",
+      "x": 50.86163,
+      "z": -138.98595,
+      "url": "/p/C02",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C03",
+      "name": "Parcel C03",
+      "x": 64.4142,
+      "z": -133.24718,
+      "url": "/p/C03",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C04",
+      "name": "Parcel C04",
+      "x": 75.56035,
+      "z": -127.25814,
+      "url": "/p/C04",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C05",
+      "name": "Parcel C05",
+      "x": 85.10078,
+      "z": -121.08616,
+      "url": "/p/C05",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C06",
+      "name": "Parcel C06",
+      "x": 93.74037,
+      "z": -114.52835,
+      "url": "/p/C06",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C07",
+      "name": "Parcel C07",
+      "x": 101.87648,
+      "z": -107.35541,
+      "url": "/p/C07",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C08",
+      "name": "Parcel C08",
+      "x": 109.4654,
+      "z": -99.60585,
+      "url": "/p/C08",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C09",
+      "name": "Parcel C09",
+      "x": 116.78444,
+      "z": -90.91421,
+      "url": "/p/C09",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C10",
+      "name": "Parcel C10",
+      "x": 124.12324,
+      "z": -80.60658,
+      "url": "/p/C10",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C11",
+      "name": "Parcel C11",
+      "x": 131.51535,
+      "z": -67.88013,
+      "url": "/p/C11",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C12",
+      "name": "Parcel C12",
+      "x": 138.71773,
+      "z": -51.58866,
+      "url": "/p/C12",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C13",
+      "name": "Parcel C13",
+      "x": 138.89697,
+      "z": 51.10413,
+      "url": "/p/C13",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C14",
+      "name": "Parcel C14",
+      "x": 98.83922,
+      "z": 110.15811,
+      "url": "/p/C14",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C15",
+      "name": "Parcel C15",
+      "x": 84.88931,
+      "z": 121.2345,
+      "url": "/p/C15",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C16",
+      "name": "Parcel C16",
+      "x": 72.4286,
+      "z": 129.06625,
+      "url": "/p/C16",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C17",
+      "name": "Parcel C17",
+      "x": 52.07256,
+      "z": 138.53681,
+      "url": "/p/C17",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C18",
+      "name": "Parcel C18",
+      "x": 35.05205,
+      "z": 143.78927,
+      "url": "/p/C18",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C19",
+      "name": "Parcel C19",
+      "x": -33.79593,
+      "z": 144.08968,
+      "url": "/p/C19",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C20",
+      "name": "Parcel C20",
+      "x": -50.86163,
+      "z": 138.98595,
+      "url": "/p/C20",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C21",
+      "name": "Parcel C21",
+      "x": -64.4142,
+      "z": 133.24718,
+      "url": "/p/C21",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C22",
+      "name": "Parcel C22",
+      "x": -75.56035,
+      "z": 127.25814,
+      "url": "/p/C22",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C23",
+      "name": "Parcel C23",
+      "x": -85.10078,
+      "z": 121.08616,
+      "url": "/p/C23",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C24",
+      "name": "Parcel C24",
+      "x": -93.74037,
+      "z": 114.52835,
+      "url": "/p/C24",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C25",
+      "name": "Parcel C25",
+      "x": -101.87648,
+      "z": 107.35541,
+      "url": "/p/C25",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C26",
+      "name": "Parcel C26",
+      "x": -109.4654,
+      "z": 99.60585,
+      "url": "/p/C26",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C27",
+      "name": "Parcel C27",
+      "x": -116.78444,
+      "z": 90.91421,
+      "url": "/p/C27",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C28",
+      "name": "Parcel C28",
+      "x": -125.78412,
+      "z": 77.98946,
+      "url": "/p/C28",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C29",
+      "name": "Parcel C29",
+      "x": -134.02418,
+      "z": 62.78151,
+      "url": "/p/C29",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C30",
+      "name": "Parcel C30",
+      "x": -140.59586,
+      "z": 46.22557,
+      "url": "/p/C30",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C31",
+      "name": "Parcel C31",
+      "x": -141.07222,
+      "z": -44.75074,
+      "url": "/p/C31",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C32",
+      "name": "Parcel C32",
+      "x": -134.02418,
+      "z": -62.78151,
+      "url": "/p/C32",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C33",
+      "name": "Parcel C33",
+      "x": -67.19059,
+      "z": -131.86897,
+      "url": "/p/C33",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C34",
+      "name": "Parcel C34",
+      "x": -50.86163,
+      "z": -138.98595,
+      "url": "/p/C34",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    },
+    {
+      "id": "C35",
+      "name": "Parcel C35",
+      "x": -33.79593,
+      "z": -144.08968,
+      "url": "/p/C35",
+      "description": "Explore this location in Canopy.",
+      "ring": "C"
+    }
+  ],
+  "region": [
+    {
+      "id": "archive",
+      "name": "Solar Archive",
+      "x": 219.2031021678297,
+      "z": -219.20310216782974,
+      "url": "/go/archive",
+      "description": "Walk under the bronze sun dial into the open rotunda.",
+      "ring": null
+    },
+    {
+      "id": "market",
+      "name": "Saffron Market",
+      "x": 219.20310216782974,
+      "z": 219.2031021678297,
+      "url": "/go/market",
+      "description": "Browse the spice stalls along the shaded arcade.",
+      "ring": null
+    },
+    {
+      "id": "conservatory",
+      "name": "Glass Conservatory",
+      "x": -219.2031021678297,
+      "z": 219.20310216782977,
+      "url": "/go/conservatory",
+      "description": "Follow the garden path beneath the glass vault.",
+      "ring": null
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Court",
+      "x": -219.20310216782977,
+      "z": -219.20310216782968,
+      "url": "/go/oracle",
+      "description": "Stand inside the rings of the open-air observatory.",
+      "ring": null
+    },
+    {
+      "id": "observatory",
+      "name": "Sky Observatory",
+      "x": 0,
+      "z": -640,
+      "url": "/go/observatory",
+      "description": "Walk beneath the bronze orrery in the north pass.",
+      "ring": null
+    },
+    {
+      "id": "harbor",
+      "name": "Lake Harbor",
+      "x": 640,
+      "z": 0,
+      "url": "/go/harbor",
+      "description": "Follow the waterfront arcade to the long pier.",
+      "ring": null
+    },
+    {
+      "id": "orchard",
+      "name": "Sun Orchard",
+      "x": 0,
+      "z": 640,
+      "url": "/go/orchard",
+      "description": "Wander between flowering fruit trees and pergolas.",
+      "ring": null
+    },
+    {
+      "id": "ruins",
+      "name": "Temple Ruins",
+      "x": -640,
+      "z": 0,
+      "url": "/go/ruins",
+      "description": "Explore a broken colonnade above the western valley.",
+      "ring": null
+    }
+  ],
+  "trams": [
+    {
+      "id": "tram-east",
+      "name": "East Junction",
+      "x": 177.64999999999998,
+      "z": 4.0413344371862655e-16,
+      "url": "/at/177.65/6.24/0.00?yaw=180.0&view=tram-east",
+      "description": "Take the broad stairs through the wall, then turn toward the platform. City Loop stops here on alternate laps.",
+      "ring": null
+    },
+    {
+      "id": "tram-market",
+      "name": "Saffron Market",
+      "x": 185.54991714331143,
+      "z": 206.0740601048814,
+      "url": "/at/185.55/6.24/206.07?yaw=228.0&view=tram-market",
+      "description": "Stairs at both ends and a lift to the platform. Walk aboard when the doors open.",
+      "ring": null
+    },
+    {
+      "id": "tram-conservatory",
+      "name": "Glass Conservatory",
+      "x": -206.07406010488145,
+      "z": 185.54991714331135,
+      "url": "/at/-206.07/6.24/185.55?yaw=318.0&view=tram-conservatory",
+      "description": "Stairs at both ends and a lift to the platform. Walk aboard when the doors open.",
+      "ring": null
+    },
+    {
+      "id": "tram-theatre",
+      "name": "Theatre",
+      "x": -157.5,
+      "z": 0,
+      "url": "/at/-157.50/6.24/0.00?yaw=0.0&view=tram-theatre",
+      "description": "Cross the bridge to the Royal Box and upper gallery. Take either staircase down for the stage door.",
+      "ring": null
+    },
+    {
+      "id": "tram-oracle",
+      "name": "Oracle Court",
+      "x": -185.54991714331135,
+      "z": -206.07406010488143,
+      "url": "/at/-185.55/6.24/-206.07?yaw=48.0&view=tram-oracle",
+      "description": "Stairs at both ends and a lift to the platform. Walk aboard when the doors open.",
+      "ring": null
+    },
+    {
+      "id": "tram-archive",
+      "name": "Solar Archive",
+      "x": 206.07406010488143,
+      "z": -185.54991714331138,
+      "url": "/at/206.07/6.24/-185.55?yaw=138.0&view=tram-archive",
+      "description": "Stairs at both ends and a lift to the platform. Walk aboard when the doors open.",
+      "ring": null
+    },
+    {
+      "id": "tram-lake",
+      "name": "Lake Harbor",
+      "x": 689.53,
+      "z": -3.3,
+      "url": "/at/689.53/9.24/-3.30?yaw=90.0&view=tram-lake",
+      "description": "The city stairs lead straight to the pier path. Turn south for the water.",
+      "ring": null
+    }
+  ]
+}

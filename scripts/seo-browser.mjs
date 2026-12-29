@@ -1,3 +1,4 @@
+import { verifyHqAtlas } from './hq-atlas-browser.mjs';
 import { chromium } from '@playwright/test';
 import { spawn } from 'node:child_process';
 import assert from 'node:assert/strict';
@@ -24,5 +25,6 @@ try {
  await page.setViewportSize({width:390,height:844});
  await page.screenshot({path:'artifacts/seo/mobile.png'});
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'mobile page overflows');
+ await verifyHqAtlas(page,'http://127.0.0.1:4326');
  console.log('Browser SEO checks passed: public navigation, canonical, social card, private noindex and mobile width.');
 } finally {await browser?.close();server.kill();}
