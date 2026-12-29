@@ -15,6 +15,7 @@
 .hq-split { display:grid; grid-template-columns:1fr 1.5fr; gap:3rem; border-top:1px solid var(--color-border); padding-top:2.5rem; }
 .hq-prose p:first-child { margin-top:0; }
 .hq-prose p { max-width:67ch; color:var(--color-ink-muted); }
+.hq-guide { scroll-margin-top:8rem; }
 .hq-section-head { max-width:700px; margin-bottom:2rem; }
 .hq-section-head>p:last-child { color:var(--color-ink-muted); }
 .hq-map-layout { display:grid; grid-template-columns:1.2fr 1fr; gap:2.5rem; align-items:start; }
