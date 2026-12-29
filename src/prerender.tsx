@@ -49,7 +49,7 @@ export function renderPublicPage(path: string): string {
         </header>
         <main className="flex-1 w-full" style={{ maxWidth: "1140px", width: "100%", margin: "0 auto", padding: "2.5rem 1.5rem 4rem" }}>
           <Content />
-          <noscript><p>Enable JavaScript for live data, wallet connections and interactive governance tools.</p></noscript>
+          <noscript><p>{path === "/hq" ? "Enable JavaScript to search and explore the Canopy atlas." : "Enable JavaScript for live data, wallet connections and interactive governance tools."}</p></noscript>
         </main>
         <Footer />
       </div>

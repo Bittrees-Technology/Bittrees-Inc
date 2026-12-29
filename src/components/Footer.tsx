@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+import { Link, useLocation } from "react-router";
 import { BITTREES_LINKS, DAO_LINKS, CHAT_URL, GOV_LINKS, ROUTES } from "../lib/links";
 
 type FooterLinkDef = { label: string; href: string; external?: boolean };
@@ -52,6 +52,7 @@ function FooterLink({ link }: { link: FooterLinkDef }) {
 }
 
 export default function Footer() {
+  const isHq = useLocation().pathname.replace(/\/+$/, "") === ROUTES.metaverse;
   return (
     <footer style={{ borderTop: "1px solid var(--color-border)", background: "#ffffff", fontFamily: "var(--font-sans)" }}>
       <div style={{ maxWidth: "1140px", margin: "0 auto", padding: "2.5rem 1.5rem 1.5rem" }}>
@@ -84,9 +85,9 @@ export default function Footer() {
             textAlign: "center",
           }}
         >
-          <p style={{ fontSize: "0.7rem", color: "var(--color-ink-dim)", margin: 0, maxWidth: "640px" }}>
+          {!isHq && <p style={{ fontSize: "0.7rem", color: "var(--color-ink-dim)", margin: 0, maxWidth: "640px" }}>
             For information only. Nothing here is financial advice or an offer or solicitation to buy or sell any security.
-          </p>
+          </p>}
           <p style={{ fontSize: "0.72rem", color: "var(--color-ink-dim)", margin: 0 }}>
             &copy; {new Date().getFullYear()} Bittrees, Inc.
           </p>
